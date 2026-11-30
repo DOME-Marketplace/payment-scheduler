@@ -1,6 +1,6 @@
 # Payment Scheduler
 
-**Version:** 2.0.6  
+**Version:** 2.0.7  
 **Description:** Swagger REST APIs for the payment-scheduler software  
 
 
