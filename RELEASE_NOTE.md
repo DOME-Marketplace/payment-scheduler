@@ -2,6 +2,10 @@
 
 **Release Notes** of the *Payment Scheduler* software:
 
+### <code>2.0.7</code> :calendar: 30/11/2026
+**Improvements**
+* Enhanced JSON serialization by adding support for Gson @SerializedName annotations in Jackson ObjectMapper.
+
 ### <code>2.0.6</code> :calendar: 08/10/2026
 **Improvements**
 * Manage different clienId in the lear-credential JSON payload (both `credentialSubject->mandate->mandatee` and `sub` attribute)
